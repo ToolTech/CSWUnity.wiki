@@ -4,7 +4,7 @@ The utility "udpviewer.exe" opens up a communication with unity and streams the 
 
 `> "UDP Viewer"`
 
-`Opened URL 'udp::45455?nic=127.0.0.1&blocking=no&echo=yes' with output 'con:'
+Opened URL 'udp::45455?nic=127.0.0.1&blocking=no&echo=yes' with output 'con:'
 2020-06-29 19:58:25 [8746739399573599439] GizmoSDK  Debug::Initialize Gizmo3D Managed Platform
 2020-06-29 19:58:25 [8746739399573599439] GizmoSDK  Debug::Initialize Gizmo3D Managed Platform - All Set
 2020-06-29 19:58:25 [8746739399573599439] SceneManager  Debug::Initialize Graph Streaming
@@ -48,4 +48,4 @@ The utility "udpviewer.exe" opens up a communication with unity and streams the 
 2020-06-29 19:58:25 [8746739399573599439] GizmoSDK  Debug::        NodeURL:Maps/jkg_small/jkg_small.gzd
 2020-06-29 19:58:25 [8746739399573599439] GizmoSDK  Debug::        LoadState:no
 2020-06-29 19:58:25 [8746739399573599439] GizmoSDK  Debug::        Scale:    0.0000
-2020-06-29 19:58:26 [8746739399573599439] GizmoSDK  Warning::URL Adapter (crossboard_res - FULL.gzd) Error:Could not open 'crossboard_res - FULL.gzd' for reading (File Not Found)`
+2020-06-29 19:58:26 [8746739399573599439] GizmoSDK  Warning::URL Adapter (crossboard_res - FULL.gzd) Error:Could not open 'crossboard_res - FULL.gzd' for reading (File Not Found)
