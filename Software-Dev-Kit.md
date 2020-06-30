@@ -1,0 +1,1 @@
+There is a SDK that matches the functionality of this unity project for C++ dev. You can read a bit about it on the [Old GizmoSDK webpage](www.gizmosdk.com) but you should get a fresh copy from [Saab](mailto:anders.moden@saabgroup.com)
